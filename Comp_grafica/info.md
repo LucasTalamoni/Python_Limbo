@@ -1,0 +1,1 @@
+## Esses arquivos surgiram durante meus estudos na diciplina de computação gráfica, quando eu precisava de códigos rápidos para testar projeções, formas geométricas e conceitos de renderização em três dimensões. 

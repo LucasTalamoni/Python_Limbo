@@ -1,0 +1,1 @@
+# Crie um dicionário de produtos ({nome: preco}), depois calcule o preço total de uma compra com 3 produtos escolhidos pelo usuário.S

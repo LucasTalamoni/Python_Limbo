@@ -1,0 +1,1 @@
+# Peça ao usuário o nome e a nota de 3 alunos e guarde em um dicionário ({nome: nota}). Depois, pergunte um nome e mostre a nota correspondente (ou mensagem se não existir).S

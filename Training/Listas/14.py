@@ -1,0 +1,1 @@
+# Peça uma palavra ao usuário e crie uma lista com cada letra dessa palavra.

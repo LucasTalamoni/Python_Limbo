@@ -1,0 +1,1 @@
+# Dada uma lista de números, crie outra lista com o quadrado de cada número (primeiro com loop, depois usando list comprehension).

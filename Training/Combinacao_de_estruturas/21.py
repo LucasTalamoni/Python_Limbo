@@ -1,0 +1,1 @@
+# Peça vários números ao usuário até ele digitar “ok”. Guarde todos em uma lista e depois mostre: quantidade, soma, média, maior e menor.S

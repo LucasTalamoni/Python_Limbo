@@ -1,0 +1,1 @@
+# Crie um dicionário representando uma pessoa: nome, idade, cidade. Imprima cada chave e valor em uma linha.S

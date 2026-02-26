@@ -1,0 +1,1 @@
+# Monte um dicionário aninhado com informações de 3 alunos ({nome: {“idade”: x, “nota”: y}}) e imprima apenas os nomes dos alunos aprovados (nota acima de um limite).S

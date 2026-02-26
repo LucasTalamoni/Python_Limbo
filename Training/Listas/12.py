@@ -1,0 +1,1 @@
+# Peça 5 números ao usuário, guarde em uma lista e depois imprima a lista ao contrário.

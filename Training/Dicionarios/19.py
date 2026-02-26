@@ -1,0 +1,1 @@
+# Crie um “contador de letras”: peça uma frase e monte um dicionário onde a chave é a letra e o valor é quantas vezes ela aparece (ignore espaços).

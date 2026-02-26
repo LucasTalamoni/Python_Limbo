@@ -1,0 +1,1 @@
+# Crie um sistema simples de cadastro de contatos com um dicionário onde a chave é o nome e o valor é o telefone. Permita: adicionar, buscar por nome, remover e listar todos.
